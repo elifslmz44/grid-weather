@@ -1,14 +1,14 @@
 {
-  "threshold_c": 3.87,
+  "threshold_c": 3.91,
   "confusion_matrix": {
     "tn": 994,
     "fp": 8,
-    "fn": 63,
-    "tp": 31
+    "fn": 62,
+    "tp": 32
   },
-  "precision": 0.795,
-  "recall": 0.33,
-  "f1": 0.466,
+  "precision": 0.8,
+  "recall": 0.34,
+  "f1": 0.478,
   "n_actual_cold_days": 94,
-  "n_flagged_cold_days": 39
+  "n_flagged_cold_days": 40
 }

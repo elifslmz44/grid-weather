@@ -2,171 +2,171 @@
   "linear_A": [
     {
       "feature": "nd_mean",
-      "importance": 7.3251
+      "importance": 7.2627
     },
     {
       "feature": "overnight_min_mw",
-      "importance": 6.5075
+      "importance": 6.4927
     },
     {
       "feature": "nd_std",
-      "importance": 2.5861
+      "importance": 2.5719
     },
     {
       "feature": "tsd_mean",
-      "importance": 1.6461
+      "importance": 1.6357
     },
     {
       "feature": "morning_ramp_max_mw",
-      "importance": 1.2031
+      "importance": 1.2003
     },
     {
       "feature": "nd_range",
-      "importance": 1.1642
+      "importance": 1.1798
     },
     {
       "feature": "nd_max",
-      "importance": 0.9325
+      "importance": 0.9412
     },
     {
       "feature": "nd_range_roll7",
-      "importance": 0.831
+      "importance": 0.8289
     },
     {
       "feature": "nd_mean_lag1",
-      "importance": 0.601
+      "importance": 0.6023
     },
     {
       "feature": "nd_min",
-      "importance": 0.3962
+      "importance": 0.3934
     },
     {
       "feature": "nd_mean_roll7",
-      "importance": 0.2696
-    },
-    {
-      "feature": "nd_mean_lag7",
-      "importance": 0.1524
+      "importance": 0.2539
     },
     {
       "feature": "evening_peak_mw",
-      "importance": 0.0973
+      "importance": 0.1482
+    },
+    {
+      "feature": "nd_mean_lag7",
+      "importance": 0.1479
     }
   ],
   "linear_B": [
     {
       "feature": "doy_cos",
-      "importance": 3.2223
+      "importance": 3.1133
     },
     {
       "feature": "overnight_min_mw",
-      "importance": 3.0039
+      "importance": 3.0063
     },
     {
       "feature": "doy_sin",
-      "importance": 1.5883
+      "importance": 1.6039
     },
     {
       "feature": "nd_std",
-      "importance": 0.8864
+      "importance": 0.8851
     },
     {
       "feature": "nd_mean_lag7",
-      "importance": 0.8034
+      "importance": 0.7977
     },
     {
       "feature": "nd_mean_roll7",
-      "importance": 0.7908
+      "importance": 0.7892
     },
     {
       "feature": "nd_range",
-      "importance": 0.671
-    },
-    {
-      "feature": "nd_range_roll7",
-      "importance": 0.5943
+      "importance": 0.6891
     },
     {
       "feature": "evening_peak_mw",
-      "importance": 0.5849
+      "importance": 0.6236
+    },
+    {
+      "feature": "nd_range_roll7",
+      "importance": 0.5732
     },
     {
       "feature": "nd_mean_lag1",
-      "importance": 0.5567
-    },
-    {
-      "feature": "is_weekend",
-      "importance": 0.5217
+      "importance": 0.5568
     },
     {
       "feature": "nd_max",
-      "importance": 0.5201
+      "importance": 0.5317
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.5255
     },
     {
       "feature": "nd_mean",
-      "importance": 0.3936
+      "importance": 0.3857
     },
     {
       "feature": "is_holiday",
-      "importance": 0.224
+      "importance": 0.2258
     },
     {
       "feature": "nd_min",
-      "importance": 0.1913
+      "importance": 0.1915
     },
     {
       "feature": "month_sin",
-      "importance": 0.1387
-    },
-    {
-      "feature": "dow",
-      "importance": 0.1214
+      "importance": 0.1425
     },
     {
       "feature": "daylight_hours",
-      "importance": 0.0525
+      "importance": 0.1348
+    },
+    {
+      "feature": "dow",
+      "importance": 0.1225
     },
     {
       "feature": "tsd_mean",
-      "importance": 0.0485
+      "importance": 0.056
     },
     {
       "feature": "morning_ramp_max_mw",
-      "importance": 0.0423
+      "importance": 0.0416
     },
     {
       "feature": "month_cos",
-      "importance": 0.0179
+      "importance": 0.0153
     }
   ],
   "rf_A": [
     {
       "feature": "nd_mean_roll7",
-      "importance": 0.5349
+      "importance": 0.5359
     },
     {
       "feature": "overnight_min_mw",
-      "importance": 0.1693
+      "importance": 0.1696
     },
     {
       "feature": "nd_range_roll7",
-      "importance": 0.0816
+      "importance": 0.081
     },
     {
       "feature": "nd_min",
-      "importance": 0.0545
+      "importance": 0.0542
     },
     {
       "feature": "morning_ramp_max_mw",
-      "importance": 0.0418
+      "importance": 0.0416
     },
     {
       "feature": "nd_mean_lag7",
-      "importance": 0.0202
+      "importance": 0.0198
     },
     {
       "feature": "tsd_mean",
-      "importance": 0.0183
+      "importance": 0.0182
     },
     {
       "feature": "nd_mean_lag1",
@@ -178,15 +178,15 @@
     },
     {
       "feature": "nd_max",
-      "importance": 0.0139
+      "importance": 0.014
     },
     {
       "feature": "nd_mean",
-      "importance": 0.0117
+      "importance": 0.0118
     },
     {
       "feature": "nd_std",
-      "importance": 0.011
+      "importance": 0.0108
     },
     {
       "feature": "nd_range",
@@ -196,35 +196,35 @@
   "rf_B": [
     {
       "feature": "nd_mean_roll7",
-      "importance": 0.4897
+      "importance": 0.4924
     },
     {
       "feature": "overnight_min_mw",
-      "importance": 0.1105
+      "importance": 0.1108
     },
     {
       "feature": "doy_cos",
-      "importance": 0.102
+      "importance": 0.1074
     },
     {
       "feature": "doy_sin",
-      "importance": 0.0823
+      "importance": 0.0806
     },
     {
       "feature": "nd_min",
-      "importance": 0.0458
+      "importance": 0.0459
     },
     {
       "feature": "month_sin",
-      "importance": 0.0294
-    },
-    {
-      "feature": "daylight_hours",
-      "importance": 0.0277
+      "importance": 0.0301
     },
     {
       "feature": "nd_range_roll7",
-      "importance": 0.0272
+      "importance": 0.0273
+    },
+    {
+      "feature": "daylight_hours",
+      "importance": 0.0203
     },
     {
       "feature": "morning_ramp_max_mw",
@@ -232,7 +232,7 @@
     },
     {
       "feature": "nd_mean_lag7",
-      "importance": 0.0156
+      "importance": 0.0155
     },
     {
       "feature": "nd_mean_lag1",
@@ -240,19 +240,19 @@
     },
     {
       "feature": "nd_max",
-      "importance": 0.0077
+      "importance": 0.0078
     },
     {
       "feature": "tsd_mean",
-      "importance": 0.0075
+      "importance": 0.0074
     },
     {
       "feature": "evening_peak_mw",
-      "importance": 0.0068
+      "importance": 0.0067
     },
     {
       "feature": "nd_std",
-      "importance": 0.0062
+      "importance": 0.0061
     },
     {
       "feature": "nd_range",
@@ -271,11 +271,11 @@
       "importance": 0.0009
     },
     {
-      "feature": "is_holiday",
+      "feature": "is_weekend",
       "importance": 0.0002
     },
     {
-      "feature": "is_weekend",
+      "feature": "is_holiday",
       "importance": 0.0002
     }
   ]

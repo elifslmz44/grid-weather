@@ -2,75 +2,75 @@
   "folds": [
     {
       "year": 2018,
-      "mae": 1.861,
-      "rmse": 2.335,
-      "r2": 0.835,
+      "mae": 1.853,
+      "rmse": 2.325,
+      "r2": 0.836,
       "n": 365,
-      "climatology_mae": 2.317
+      "climatology_mae": 2.32
     },
     {
       "year": 2019,
-      "mae": 1.773,
-      "rmse": 2.186,
-      "r2": 0.812,
+      "mae": 1.767,
+      "rmse": 2.178,
+      "r2": 0.813,
       "n": 365,
       "climatology_mae": 2.116
     },
     {
       "year": 2020,
-      "mae": 1.934,
-      "rmse": 2.422,
+      "mae": 1.93,
+      "rmse": 2.419,
       "r2": 0.746,
       "n": 366,
-      "climatology_mae": 2.167
+      "climatology_mae": 2.169
     },
     {
       "year": 2021,
-      "mae": 1.983,
-      "rmse": 2.477,
+      "mae": 1.982,
+      "rmse": 2.473,
       "r2": 0.792,
       "n": 365,
-      "climatology_mae": 2.207
+      "climatology_mae": 2.203
     },
     {
       "year": 2022,
-      "mae": 1.768,
-      "rmse": 2.259,
+      "mae": 1.766,
+      "rmse": 2.258,
       "r2": 0.831,
       "n": 365,
-      "climatology_mae": 2.134
+      "climatology_mae": 2.136
     },
     {
       "year": 2023,
-      "mae": 1.857,
-      "rmse": 2.289,
+      "mae": 1.856,
+      "rmse": 2.29,
       "r2": 0.809,
       "n": 365,
-      "climatology_mae": 2.1
+      "climatology_mae": 2.099
     },
     {
       "year": 2024,
-      "mae": 1.651,
-      "rmse": 2.093,
-      "r2": 0.797,
+      "mae": 1.654,
+      "rmse": 2.094,
+      "r2": 0.796,
       "n": 366,
       "climatology_mae": 2.041
     },
     {
       "year": 2025,
-      "mae": 1.738,
+      "mae": 1.741,
       "rmse": 2.227,
       "r2": 0.845,
       "n": 365,
-      "climatology_mae": 2.251
+      "climatology_mae": 2.252
     }
   ],
-  "mae_mean": 1.821,
-  "mae_std": 0.102,
-  "mae_min": 1.651,
-  "mae_max": 1.983,
+  "mae_mean": 1.819,
+  "mae_std": 0.1,
+  "mae_min": 1.654,
+  "mae_max": 1.982,
   "n_folds": 8,
   "target_coverage": 0.9,
   "interval_half_width_c": 3.84,
-  "holdout_coverage": 0.922
+  "holdout_coverage": 0.921
 }

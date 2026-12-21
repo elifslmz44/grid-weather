@@ -3,161 +3,161 @@
     {
       "date": "2025-05-01",
       "weekday": "Thursday",
-      "actual_c": 19.13,
-      "predicted_c": 10.56,
-      "residual_c": 8.57,
+      "actual_c": 19.18,
+      "predicted_c": 10.53,
+      "residual_c": 8.65,
       "context": "unknown"
     },
     {
       "date": "2025-04-29",
       "weekday": "Tuesday",
-      "actual_c": 16.84,
-      "predicted_c": 9.73,
-      "residual_c": 7.11,
+      "actual_c": 16.89,
+      "predicted_c": 9.75,
+      "residual_c": 7.14,
       "context": "unknown"
     },
     {
       "date": "2025-04-30",
       "weekday": "Wednesday",
-      "actual_c": 17.93,
-      "predicted_c": 11.19,
-      "residual_c": 6.75,
+      "actual_c": 17.98,
+      "predicted_c": 11.12,
+      "residual_c": 6.85,
       "context": "unknown"
     },
     {
       "date": "2023-06-11",
       "weekday": "Sunday",
-      "actual_c": 20.73,
-      "predicted_c": 14.18,
-      "residual_c": 6.55,
+      "actual_c": 20.78,
+      "predicted_c": 14.15,
+      "residual_c": 6.63,
       "context": "weekend"
     },
     {
       "date": "2025-06-28",
       "weekday": "Saturday",
-      "actual_c": 21.7,
-      "predicted_c": 15.62,
-      "residual_c": 6.07,
+      "actual_c": 21.75,
+      "predicted_c": 15.64,
+      "residual_c": 6.11,
       "context": "weekend"
     },
     {
       "date": "2024-11-24",
       "weekday": "Sunday",
-      "actual_c": 13.76,
+      "actual_c": 13.81,
       "predicted_c": 7.77,
-      "residual_c": 5.99,
+      "residual_c": 6.04,
       "context": "weekend"
     },
     {
       "date": "2025-06-30",
       "weekday": "Monday",
-      "actual_c": 23.91,
-      "predicted_c": 17.93,
-      "residual_c": 5.98,
-      "context": "unknown"
-    },
-    {
-      "date": "2023-03-08",
-      "weekday": "Wednesday",
-      "actual_c": 0.61,
-      "predicted_c": 6.36,
-      "residual_c": -5.75,
+      "actual_c": 23.96,
+      "predicted_c": 18.04,
+      "residual_c": 5.92,
       "context": "unknown"
     },
     {
       "date": "2023-06-12",
       "weekday": "Monday",
-      "actual_c": 20.51,
+      "actual_c": 20.55,
       "predicted_c": 14.78,
-      "residual_c": 5.73,
+      "residual_c": 5.77,
+      "context": "unknown"
+    },
+    {
+      "date": "2023-10-15",
+      "weekday": "Sunday",
+      "actual_c": 6.6,
+      "predicted_c": 12.36,
+      "residual_c": -5.76,
+      "context": "weekend"
+    },
+    {
+      "date": "2023-03-08",
+      "weekday": "Wednesday",
+      "actual_c": 0.67,
+      "predicted_c": 6.36,
+      "residual_c": -5.68,
+      "context": "unknown"
+    },
+    {
+      "date": "2024-06-13",
+      "weekday": "Thursday",
+      "actual_c": 11.52,
+      "predicted_c": 17.15,
+      "residual_c": -5.63,
       "context": "unknown"
     },
     {
       "date": "2025-06-21",
       "weekday": "Saturday",
-      "actual_c": 23.93,
-      "predicted_c": 18.23,
-      "residual_c": 5.7,
-      "context": "weekend"
-    },
-    {
-      "date": "2023-10-15",
-      "weekday": "Sunday",
-      "actual_c": 6.56,
-      "predicted_c": 12.25,
-      "residual_c": -5.69,
-      "context": "weekend"
-    },
-    {
-      "date": "2024-06-13",
-      "weekday": "Thursday",
-      "actual_c": 11.47,
-      "predicted_c": 17.14,
-      "residual_c": -5.67,
-      "context": "unknown"
-    },
-    {
-      "date": "2023-03-11",
-      "weekday": "Saturday",
-      "actual_c": 1.72,
-      "predicted_c": 7.21,
-      "residual_c": -5.48,
+      "actual_c": 23.99,
+      "predicted_c": 18.36,
+      "residual_c": 5.63,
       "context": "weekend"
     },
     {
       "date": "2025-11-05",
       "weekday": "Wednesday",
-      "actual_c": 14.83,
+      "actual_c": 14.88,
       "predicted_c": 9.37,
-      "residual_c": 5.46,
-      "context": "unknown"
-    },
-    {
-      "date": "2023-06-10",
-      "weekday": "Saturday",
-      "actual_c": 19.44,
-      "predicted_c": 14.02,
-      "residual_c": 5.42,
-      "context": "weekend"
-    },
-    {
-      "date": "2024-01-15",
-      "weekday": "Monday",
-      "actual_c": -1.02,
-      "predicted_c": 4.39,
-      "residual_c": -5.4,
+      "residual_c": 5.51,
       "context": "unknown"
     },
     {
       "date": "2023-03-10",
       "weekday": "Friday",
-      "actual_c": 2.44,
-      "predicted_c": 7.84,
-      "residual_c": -5.4,
+      "actual_c": 2.5,
+      "predicted_c": 7.97,
+      "residual_c": -5.47,
       "context": "unknown"
+    },
+    {
+      "date": "2023-06-10",
+      "weekday": "Saturday",
+      "actual_c": 19.48,
+      "predicted_c": 14.03,
+      "residual_c": 5.45,
+      "context": "weekend"
+    },
+    {
+      "date": "2023-03-11",
+      "weekday": "Saturday",
+      "actual_c": 1.79,
+      "predicted_c": 7.21,
+      "residual_c": -5.42,
+      "context": "weekend"
     },
     {
       "date": "2023-11-25",
       "weekday": "Saturday",
-      "actual_c": 1.08,
-      "predicted_c": 6.43,
-      "residual_c": -5.34,
+      "actual_c": 1.16,
+      "predicted_c": 6.44,
+      "residual_c": -5.28,
       "context": "weekend"
+    },
+    {
+      "date": "2024-01-15",
+      "weekday": "Monday",
+      "actual_c": -0.93,
+      "predicted_c": 4.34,
+      "residual_c": -5.27,
+      "context": "unknown"
     },
     {
       "date": "2025-04-28",
       "weekday": "Monday",
-      "actual_c": 15.85,
-      "predicted_c": 10.6,
-      "residual_c": 5.25,
+      "actual_c": 15.89,
+      "predicted_c": 10.66,
+      "residual_c": 5.24,
       "context": "unknown"
     },
     {
-      "date": "2023-01-16",
-      "weekday": "Monday",
-      "actual_c": 0.93,
-      "predicted_c": 6.04,
-      "residual_c": -5.11,
+      "date": "2025-11-06",
+      "weekday": "Thursday",
+      "actual_c": 14.09,
+      "predicted_c": 8.99,
+      "residual_c": 5.1,
       "context": "unknown"
     }
   ],
